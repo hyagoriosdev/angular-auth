@@ -1,0 +1,6 @@
+{
+  "name": "Angular Auth",
+  "description": "A high-quality Angular application demonstrating Clean Architecture for Authentication, using Reactive Forms and Signals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
